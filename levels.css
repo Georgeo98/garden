@@ -1,0 +1,129 @@
+#level-1 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-template-rows: repeat(3, 1fr);
+}
+
+#level-2 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-template-rows: repeat(3, 1fr);
+
+  .peas {
+    grid-column: 1 / span 2;
+  }
+}
+
+#level-3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(3, 1fr);
+
+  .onions {
+    grid-column: 2 / span 2;
+  }
+
+  .tomatoes {
+    grid-column: 1 / span 2;
+  }
+
+  .carrots {
+    grid-column: 1 / span 3;
+  }
+}
+
+#level-4 {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: repeat(2, 1fr);
+
+  .peas {
+    grid-column: 1 / span 2;
+  }
+
+  .onions {
+    grid-column: 3;
+    grid-row: 1 / span 2;
+  }
+
+  .carrots {
+    grid-column: 4;
+    grid-row: 1 / span 2;
+  }
+}
+
+#level-5 {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  grid-template-rows: repeat(3, 1fr);
+
+  .carrots {
+    grid-column: 1;
+    grid-row: 1 / span 3;
+  }
+
+  .tomatoes {
+    grid-row: 3;
+    grid-column: 2 / span 3;
+  }
+
+  .onions {
+    grid-column: 3;
+    grid-row: 1 / span 2;
+  }
+
+  .peas {
+    grid-row: 2;
+    grid-column: 4 / span 2;
+  }
+
+  .lettuce {
+    grid-column: 5;
+  }
+}
+
+#level-6 {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: repeat(4, 1fr);
+
+  .carrots {
+    grid-row: 1;
+    grid-column: 1 / span 5;
+  }
+
+  .onions {
+    grid-row: 2 / span 2;
+  }
+
+  .peas {
+    grid-row: 2 / span 2;
+    grid-column: 2 / span 2;
+  }
+
+  .tomatoes {
+    grid-row: 2 / span 2;
+  }
+
+  .lettuce {
+    grid-row: 4;
+    grid-column: 1 / span 5;
+  }
+}
+
+#level-7 {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(5ch, 1fr));
+}
+
+#level-8 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, 15ch);
+  grid-auto-rows: 5ch;
+}
+
+#level-9 {
+  display: grid;
+  grid-auto-rows: minmax(5rem, 1fr);
+  grid-template-columns: repeat(auto-fit, minmax(5rem, 1fr));
+}
